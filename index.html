@@ -40,7 +40,42 @@ h2{text-align:center;font-size:1.7rem;letter-spacing:.15em;text-transform:upperc
 .card li::before{content:"▸ ";color:var(--gold)}
 .feat{border-color:var(--gold);box-shadow:0 0 28px rgba(200,155,94,.18)}
 .note{text-align:center;font-size:.85rem;opacity:.65;margin-top:22px}
-.work{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border:1px dashed rgba(200,155,94,.45);border-radius:6px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.work{
+  display:block;
+  aspect-ratio:auto;
+  overflow:hidden;
+  border:1px solid rgba(200,155,94,.3);
+  border-radius:8px;
+  background:#2A0D1B;
+  color:var(--sand);
+  font-size:1rem;
+  position:relative;
+  transition:transform .3s ease;
+}
+
+.work:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+
+.work img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+
+.work h3{
+  color:var(--champ);
+  padding:16px 16px 4px;
+  font-size:1.05rem;
+}
+
+.work p{
+  padding:0 16px 18px;
+  font-size:.9rem;
+  opacity:.8;
+}
 .contact{text-align:center;background:var(--plum)}
 .contact a.line{display:block;font-size:1.15rem;margin:8px 0}
 .contact a.line:hover{color:var(--champ)}
@@ -85,39 +120,40 @@ header,.hero,section,footer{position:relative;z-index:1}
   <p class="note">Extra hours 500 SEK each. VAT information is confirmed in your quote.</p>
 </div></section>
 
-\<section id="work">   \<div class="wrap">     \<h2 class="gold">Selected Work\</h2>     \<p class="sub">Creative concepts. Professional execution. New stories coming soon.\</p>
+<section id="work">
+  <div class="wrap">
 
-```
-<div class="grid">
+    <h2 class="gold">Selected Work</h2>
+    <p class="sub">Creative concepts. Professional execution. New stories coming soon.</p>
 
-  <div class="work">
-    <img src="assets/event-photography.jpg" alt="Event Photography">
-    <h3>Event Photography</h3>
-    <p>Ceremonies, celebrations &amp; special moments.</p>
+    <div class="grid">
+
+      <div class="work">
+        <img src="assets/event-photography.jpg" alt="Event Photography">
+        <h3>Event Photography</h3>
+        <p>Ceremonies, celebrations &amp; special moments.</p>
+      </div>
+
+      <div class="work">
+        <img src="assets/commercial-photography.jpg" alt="Commercial Photography">
+        <h3>Commercial Photography</h3>
+        <p>Products, brands &amp; business photography.</p>
+      </div>
+
+      <div class="work">
+        <img src="assets/social-media-content.jpg" alt="Social Media &amp; Personal Branding">
+        <h3>Social Media &amp; Personal Branding</h3>
+        <p>Reels, short-form videos &amp; personal brand content.</p>
+      </div>
+
+    </div>
+
+    <p class="sub" style="font-size:12px;margin-top:20px;">
+      Concept visuals created to showcase our creative direction.
+    </p>
+
   </div>
-
-  <div class="work">
-    <img src="assets/commercial-photography.jpg" alt="Commercial Photography">
-    <h3>Commercial Photography</h3>
-    <p>Products, brands &amp; business photography.</p>
-  </div>
-
-  <div class="work">
-    <img src="assets/social-media-content.jpg" alt="Social Media & Personal Branding">
-    <h3>Social Media &amp; Personal Branding</h3>
-    <p>Reels, short-form videos &amp; personal brand content.</p>
-  </div>
-
-</div>
-
-<p class="sub" style="font-size:12px;margin-top:20px;">
-  Concept visuals created to showcase our creative direction.
-</p>
-```
-
-&#x20; \</div>
-\</section>
-
+</section>
 
 <section class="contact" id="contact"><div class="wrap">
   <h2 class="gold">Let's Create Together</h2><p class="sub">Tell us about your event or project.</p>
