@@ -49,6 +49,8 @@ h2{text-align:center;font-size:1.7rem;letter-spacing:.15em;text-transform:upperc
 .card h3{color:var(--gold-hi);margin-bottom:8px;letter-spacing:.06em}
 .price{font-size:2rem;font-weight:700;margin:10px 0}
 .price small{font-size:.8rem;opacity:.7;font-weight:400}
+.old{text-decoration:line-through;opacity:.5;font-size:1rem;font-weight:400;margin-right:10px}
+.launch{display:table;margin:0 auto 28px;padding:8px 18px;background:linear-gradient(135deg,var(--gold-hi),var(--gold));color:var(--black);font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;border-radius:3px;text-align:center}
 .card ul{list-style:none;margin-top:12px}
 .card li{padding:6px 0;border-top:1px solid rgba(245,239,227,.12);font-size:.92rem}
 .card li::before{content:"▸ ";color:var(--gold)}
@@ -107,13 +109,14 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 </div></section>
 
 <section id="packages" style="background:var(--surface)"><div class="wrap">
-  <h2 class="gold">Event Packages</h2><p class="sub">Introductory prices. Custom quotes available.</p>
+  <h2 class="gold">Event Packages</h2><p class="sub">Launch prices for our first 5 bookings. Custom quotes available.</p>
+  <div class="launch">Launch price – first 5 bookings only</div>
   <div class="grid">
-    <div class="card"><h3>Basic</h3><div class="price">1,500 <small>SEK</small></div><ul><li>2 hours of coverage</li><li>40 edited photos</li><li>Online gallery link</li></ul></div>
-    <div class="card feat"><h3>Standard</h3><div class="price">2,750 <small>SEK</small></div><ul><li>3–4 hours of coverage</li><li>80 edited photos</li><li>30–60 second reel</li><li>Delivery in 3–5 days</li></ul></div>
-    <div class="card"><h3>Premium</h3><div class="price">4,500 <small>SEK</small></div><ul><li>Half-day coverage</li><li>150 edited photos</li><li>2–3 minute highlight video</li><li>Social media reel</li></ul></div>
+    <div class="card"><h3>Basic</h3><div class="price"><s class="old" aria-label="Regular price 2,500 SEK">2,500</s>1,500 <small>SEK</small></div><ul><li>2 hours of coverage</li><li>40 edited photos</li><li>Online gallery link</li></ul></div>
+    <div class="card feat"><h3>Standard</h3><div class="price"><s class="old" aria-label="Regular price 4,500 SEK">4,500</s>2,750 <small>SEK</small></div><ul><li>3–4 hours of coverage</li><li>80 edited photos</li><li>30–60 second reel</li><li>Delivery in 3–5 days</li></ul></div>
+    <div class="card"><h3>Premium</h3><div class="price"><s class="old" aria-label="Regular price 7,500 SEK">7,500</s>4,500 <small>SEK</small></div><ul><li>Half-day coverage</li><li>150 edited photos</li><li>2–3 minute highlight video</li><li>Social media reel</li></ul></div>
   </div>
-  <p class="note">Extra hours 500 SEK each. VAT information is confirmed in your quote.</p>
+  <p class="note">Extra hour 500 SEK (regular 800 SEK). Regular prices apply after the first 5 bookings. VAT information is confirmed in your quote.</p>
   <div class="card custom">
     <h3>Product, Commercial &amp; Monthly Content</h3>
     <p>Product shoots, brand photography and monthly social media content are priced by project. Tell us what you need and get a clear quote.</p>
