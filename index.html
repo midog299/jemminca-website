@@ -75,14 +75,23 @@ h2{text-align:center;font-size:1.7rem;letter-spacing:.15em;text-transform:upperc
 .work p{padding:0 16px 18px;font-size:.9rem;opacity:.8}
 .work::after{content:"JEMMINCA";position:absolute;right:10px;top:10px;font-size:.7rem;letter-spacing:.3em;color:var(--ivory);opacity:.6;text-shadow:0 1px 4px rgba(0,0,0,.7)}
 .contact{text-align:center;background:var(--surface)}
-.contact a.line{display:block;font-size:1.15rem;margin:8px 0}
-.contact a.line:hover{color:var(--gold-hi)}
-.contact .socials{margin-top:22px}
+.ctas{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:720px;margin:0 auto 36px}
+.cta{display:flex;align-items:center;gap:16px;text-align:left;padding:18px 20px;border:1px solid var(--line);border-radius:8px;background:linear-gradient(160deg,var(--surface2),var(--black));transition:border-color .2s,transform .2s}
+.cta:hover{border-color:var(--gold);transform:translateY(-3px)}
+.ico{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-hi);transition:background .2s,color .2s}
+.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cta small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+.cta strong{font-size:1.02rem;font-weight:600;word-break:break-word}
+.follow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-bottom:16px}
+.social-row{display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+.soc{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.soc .ico{width:54px;height:54px}
+.soc:hover .ico{background:linear-gradient(135deg,var(--gold-hi),var(--gold));color:var(--black)}
 footer{text-align:center;padding:26px 0;font-size:.8rem;opacity:.6;border-top:1px solid var(--line)}
 body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url("assets/logo-badge.png") center/min(70vw,520px) no-repeat;opacity:.045}
 .hero,section,footer{position:relative;z-index:1}
 @media(max-width:640px){nav a:not(.keep){display:none}section{padding:56px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work,.cta,.ico{transition:none}}
 </style>
 </head>
 <body>
@@ -151,13 +160,22 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 
 <section class="contact" id="contact"><div class="wrap">
   <h2 class="gold">Let's Create Together</h2><p class="sub">Tell us about your event or project.</p>
-  <a class="line" href="mailto:info@jemminca.se">info@jemminca.se</a>
-  <a class="line" href="https://wa.me/46720214901" target="_blank" rel="noopener noreferrer">WhatsApp: +46 72 021 49 01</a>
-  <p class="socials">
-    <a class="btn" href="https://instagram.com/jemminca" target="_blank" rel="noopener noreferrer">Instagram</a>
-    <a class="btn" href="https://facebook.com/jemminca" target="_blank" rel="noopener noreferrer">Facebook</a>
-    <a class="btn" href="https://www.tiktok.com/@jemminca" target="_blank" rel="noopener noreferrer">TikTok</a>
-  </p>
+  <div class="ctas">
+    <a class="cta" href="mailto:info@jemminca.se">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+      <span><small>Email</small><strong>info@jemminca.se</strong></span>
+    </a>
+    <a class="cta" href="https://wa.me/46720214901" target="_blank" rel="noopener noreferrer">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.4L3 21z"/><path d="M9.2 8.8c.2 2.6 2.9 5.3 5.5 5.6l1.3-1.4-2.1-1-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-1-2.1-1.2 1.4z"/></svg></span>
+      <span><small>WhatsApp</small><strong>+46 72 021 49 01</strong></span>
+    </a>
+  </div>
+  <p class="follow">Follow our work</p>
+  <div class="social-row">
+    <a class="soc" href="https://instagram.com/jemminca" target="_blank" rel="noopener noreferrer" aria-label="Jemminca on Instagram"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></span>Instagram</a>
+    <a class="soc" href="https://facebook.com/jemminca" target="_blank" rel="noopener noreferrer" aria-label="Jemminca on Facebook"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></span>Facebook</a>
+    <a class="soc" href="https://www.tiktok.com/@jemminca" target="_blank" rel="noopener noreferrer" aria-label="Jemminca on TikTok"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.3 2.3 1.8 3.8 4 4"/></svg></span>TikTok</a>
+  </div>
 </div></section>
 
 <footer>© 2026 Jemminca · Stockholm, Sweden · Ideas into Impact.</footer>
