@@ -49,6 +49,12 @@ h2{text-align:center;font-size:1.7rem;letter-spacing:.15em;text-transform:upperc
 .card h3{color:var(--gold-hi);margin-bottom:8px;letter-spacing:.06em}
 .price{font-size:2rem;font-weight:700;margin:10px 0}
 .price small{font-size:.8rem;opacity:.7;font-weight:400}
+.price.sm{font-size:1.5rem}
+.mini{font-size:.85rem;opacity:.75;margin-top:6px}
+.num{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold-hi);font-weight:700;margin-bottom:12px}
+details.faq{max-width:760px;margin:0 auto 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface2);padding:14px 18px}
+details.faq summary{cursor:pointer;font-weight:600;color:var(--gold-hi)}
+details.faq p{margin-top:8px;opacity:.85}
 .old{text-decoration:line-through;opacity:.5;font-size:1rem;font-weight:400;margin-right:10px}
 .launch{display:table;margin:0 auto 28px;padding:8px 18px;background:linear-gradient(135deg,var(--gold-hi),var(--gold));color:var(--black);font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;border-radius:3px;text-align:center}
 .card ul{list-style:none;margin-top:12px}
@@ -97,7 +103,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 <body>
 <header><div class="wrap">
   <a class="brand" href="#top"><img src="assets/logo-badge.png" alt="" onerror="this.style.display='none'"><span class="gold notranslate" translate="no">JEMMINCA</span></a>
-  <nav><a href="#services">Services</a><a href="#packages">Packages</a><a href="#work">Work</a><a class="keep" href="#contact">Contact</a></nav>
+  <nav><a href="#services">Services</a><a href="#packages">Packages</a><a href="#work">Work</a><a href="#faq">FAQ</a><a class="keep" href="#contact">Contact</a></nav>
 </div></header>
 
 <div class="hero" id="top"><div class="wrap">
@@ -127,10 +133,47 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   </div>
   <p class="note">Extra hour 500 SEK (regular 800 SEK). Regular prices apply after the first 5 bookings. VAT information is confirmed in your quote.</p>
   <div class="card custom">
-    <h3>Product, Commercial &amp; Monthly Content</h3>
-    <p>Product shoots, brand photography and monthly social media content are priced by project. Tell us what you need and get a clear quote.</p>
+    <h3>Commercial &amp; Custom Projects</h3>
+    <p>Commercial campaigns, larger productions and anything not listed here are priced by project. Tell us what you need and get a clear quote.</p>
     <a class="btn fill" href="https://wa.me/46720214901?text=Hi%20Jemminca%2C%20I%27d%20like%20a%20quote" target="_blank" rel="noopener noreferrer">Request a Quote</a>
   </div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2 class="gold">By the Hour &amp; More Services</h2><p class="sub">Clear starting prices. Launch prices on hourly rates apply to our first 5 bookings.</p>
+  <div class="grid">
+    <div class="card"><h3>Photo by the Hour</h3><div class="price"><s class="old" aria-label="Regular price 1,200 SEK">1,200</s>900 <small>SEK / hour</small></div><ul><li>Minimum 2 hours</li><li>Edited photos, online gallery</li><li>Delivery in 3–5 days</li></ul></div>
+    <div class="card feat"><h3>Photo + Video by the Hour</h3><div class="price"><s class="old" aria-label="Regular price 2,200 SEK">2,200</s>1,800 <small>SEK / hour</small></div><ul><li>Minimum 2 hours</li><li>Edited photos and a short reel</li><li>Delivery in 5–7 days</li></ul></div>
+    <div class="card"><h3>Community &amp; Private Events</h3><p>Engagements, henna nights, katb el-kitab, Eid and family celebrations. We work in Arabic, English, Spanish and Swedish. Hourly rates apply.</p></div>
+  </div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Portrait / Headshot</h3><div class="price sm">from 800 <small>SEK</small></div><p class="mini">30 min, 1 person, 10 edited photos. Teams of 10+: 500 SEK per person.</p></div>
+    <div class="card"><h3>Personal Branding Session</h3><div class="price sm">from 2,500 <small>SEK</small></div><p class="mini">2 hours, 30 edited photos and 2 short reels.</p></div>
+    <div class="card"><h3>Single Reel</h3><div class="price sm">from 1,200 <small>SEK</small></div><p class="mini">15–60 second vertical video, filmed and edited.</p></div>
+    <div class="card"><h3>Product Photography</h3><div class="price sm">from 1,500 <small>SEK</small></div><p class="mini">Up to 10 products, 1 edited photo each. Extra products 100 SEK.</p></div>
+    <div class="card"><h3>Highlight Video Add-on</h3><div class="price sm">from 2,000 <small>SEK</small></div><p class="mini">2–3 minute event film, added to a Basic or Standard package.</p></div>
+    <div class="card"><h3>Monthly Content</h3><div class="price sm">3,500 – 6,000 <small>SEK / month</small></div><p class="mini">Starter: 1 shoot, 20 photos, 4 reels. Growth: 2 shoots, 40 photos, 8 reels. 3-month minimum.</p></div>
+  </div>
+  <p class="note">Prices in SEK. VAT information is confirmed in your quote. Travel is included within Norrtälje municipality; other locations are quoted separately.</p>
+</div></section>
+
+<section id="process" style="background:var(--surface)"><div class="wrap">
+  <h2 class="gold">How It Works</h2><p class="sub">Simple, clear and no surprises.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Tell us what you need</h3><p>Send the date, place, number of hours and what you want delivered.</p></div>
+    <div class="card"><div class="num">2</div><h3>Get a written quote</h3><p>You receive a clear quote within 24 hours.</p></div>
+    <div class="card"><div class="num">3</div><h3>Confirm with a deposit</h3><p>30% secures your date. The rest is paid on delivery.</p></div>
+    <div class="card"><div class="num">4</div><h3>We shoot and deliver</h3><p>Photos in 3–5 days, video in 5–7 days, in a private online gallery.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2 class="gold">Questions</h2><p class="sub">Quick answers before you book.</p>
+  <details class="faq"><summary>How do I book?</summary><p>Message us on WhatsApp or email with your date and details. We reply with a quote, and a 30% deposit confirms your date.</p></details>
+  <details class="faq"><summary>How fast do I get my photos and videos?</summary><p>Photos are delivered in 3–5 days and videos in 5–7 days, through a private online gallery.</p></details>
+  <details class="faq"><summary>Can I reschedule?</summary><p>Yes, rescheduling is free up to 48 hours before the event.</p></details>
+  <details class="faq"><summary>Do you travel?</summary><p>Travel is included within Norrtälje municipality. Other locations, including Stockholm and Uppsala, are quoted separately.</p></details>
+  <details class="faq"><summary>Which languages do you work in?</summary><p>Arabic, English, Spanish and Swedish.</p></details>
 </div></section>
 
 <section id="work">
